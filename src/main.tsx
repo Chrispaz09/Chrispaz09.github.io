@@ -3,7 +3,7 @@ import {createRoot} from 'react-dom/client';
 import {ArrowDown, ArrowUpRight, ArrowRight, GitFork as Github, Link as Linkedin, Mail, Download, Code2, Layers3, Database, Server, Workflow, Braces, Menu, X, CheckCircle2, GitBranch, ShieldCheck, MapPin, ChevronDown, Activity, Sparkles} from 'lucide-react';
 import {profile, projects, stack} from './content';
 import './styles.css';
-import headshot from "./assets/images/Portfolio Headshot.webp";
+import headshot from "./assets/Images/Portfolio Headshot.webp";
 import nttDataLogo from "./assets/Images/companies/Launch by NTT Data Icon.png";
 import morganWhiteLogo from "./assets/Images/companies/MWG icon.png";
 
