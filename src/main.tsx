@@ -28,7 +28,7 @@ function App(){
           <div className="eyebrow"><span className="status-dot"/> Open to Work</div>
           <h1>Hello, I'm Christian.<br/><span>Frontend + Backend + AI Empowered.</span></h1>
           <p>Software engineer with 7+ years of experience building reliable APIs and enterprise applications, and modernizing legacy systems.</p>
-          <div className="hero-actions"><a className="button primary" href="#projects">Explore my work <ArrowDown size={17}/></a><External href={profile.github} className="button secondary"><Github size={18}/> View GitHub</External>{profile.resume&&<a className="button secondary" href={profile.resume} download><Download size={17}/> Résumé</a>}</div>
+          <div className="hero-actions"><a className="button primary" href="#projects">Explore my work <ArrowDown size={17}/></a><External href={profile.github} className="button secondary"><Github size={18}/> View GitHub</External></div>
           <div className="location"><MapPin size={15}/> San Antonio, Texas</div>
         </div>
         <div className="hero-visual" aria-label="Engineering focus: API development, frontend applications, messaging, and data">
